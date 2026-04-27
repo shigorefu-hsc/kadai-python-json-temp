@@ -5,6 +5,8 @@ import json
 # json.load(f) で読み込んだデータはリストになります
 # students = json.load(f)
 
+students = []
+
 print("\n--- 学生一覧 ---\n")
 
 # =========================

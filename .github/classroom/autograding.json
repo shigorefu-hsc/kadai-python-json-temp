@@ -1,0 +1,14 @@
+{
+  "tests": [
+    {
+      "name": "Task 1-3 pytest",
+      "setup": "python -m pip install --upgrade pip pytest",
+      "run": "python -m pytest -q",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 100
+    }
+  ]
+}
